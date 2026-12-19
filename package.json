@@ -1,0 +1,23 @@
+{
+  "name": "aetherhold",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "portable": "node scripts/portable.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.2.0",
+    "@fontsource/ibm-plex-sans": "^5.2.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.0",
+    "vite": "^7.2.0"
+  }
+}
